@@ -10,7 +10,7 @@
 
 Despliegue en Microsoft Azure · Topología real para los laboratorios 1–9
 
-Versión 2.0  |  17 de noviembre de 2026  |  Documento de operación para instructor
+Versión 2.0  \|  17 de noviembre de 2026  \|  Documento de operación para instructor
 
 Repositorio de referencia: https://github.com/Netec-Mx/BIG-IP-ADMIN
 
